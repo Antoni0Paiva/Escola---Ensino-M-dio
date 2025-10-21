@@ -11,7 +11,7 @@ public Estudante(int id, String nome) {
     }
     public void setId ( int id) {
         if (id < 0) {
-            throw new IllegalArgumentException("O id tem que ser maior que zero");
+            throw new IllegalArgumentException("O id não pode ser menor que zero");
         }
         this.id = id;
     }
